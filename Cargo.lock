@@ -32,9 +32,9 @@ checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
 
 [[package]]
 name = "feedback-machines"
-version = "0.7.0"
+version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "92cfc70539291faea66716a995a726ffcdcde90a42c6862b7bcb6d2132fa44e8"
+checksum = "ad3666266c28d9c001278203d4966a86e0a5be38218c7a9deb5655755a0f94ab"
 
 [[package]]
 name = "getrandom"

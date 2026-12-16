@@ -29,7 +29,7 @@ probe = ["dep:libc", "dep:serde", "dep:objc2-foundation"]
 android-binder = ["probe"]
 
 [dependencies]
-feedback-machines = ">=0.7"
+feedback-machines = ">=0.8"
 periscope-machines = ">=0.5"
 libc = { version = "0.2.191", optional = true }
 serde = { version = "1", features = ["derive"], optional = true }
