@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/seuros/vitals_machines/compare/vitals-machines-v0.6.0...vitals-machines-v0.6.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** require feedback-machines 0.8 ([496ce92](https://github.com/seuros/vitals_machines/commit/496ce9242972d444f3d1495e42e314b769e07417))
+
 ## [0.6.0](https://github.com/seuros/vitals_machines/compare/vitals-machines-v0.5.0...vitals-machines-v0.6.0) (2026-11-23)
 
 
